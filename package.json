@@ -1,0 +1,13 @@
+{
+  "name": "invoicematch",
+  "version": "1.0.0",
+  "description": "A synthetic-data demo that keeps checkout and invoice totals aligned",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
